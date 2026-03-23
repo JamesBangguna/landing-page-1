@@ -47,10 +47,13 @@ body {
   text-decoration: none;
   transition: all 0.3s ease;
 }
-
+/* BUTTON */
 .btn-primary {
-  background: var(--primary);
+  background: blue;
+  padding: 12px 20px;
+  text-decoration: none;
   color: white;
+  border-radius: 5px;
 }
 
 .btn-primary:hover {
@@ -79,6 +82,7 @@ body {
 
 .navbar__menu {
   display: flex;
+  list-style: none;
   gap: var(--spacing-md);
 }
 
@@ -242,6 +246,10 @@ body {
 /* ============================= */
 
 @media (min-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
   .hero__title {
     font-size: 60px;
   }
